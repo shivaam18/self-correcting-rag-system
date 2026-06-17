@@ -1,12 +1,39 @@
 # Self-Correcting RAG System
 
-🚧 This project is currently under active development.
+🚧 PROJECT STATUS: Actively under development
 
-## Overview
-Advanced Retrieval-Augmented Generation system with:
-- Iterative retrieval and validation loop
-- Confidence-based response evaluation
-- Query refinement for improving answer quality
+---
 
-## Status
-Phase 1: Project setup and base architecture (in progress)
+## 🧠 Idea
+A retrieval-augmented generation system that improves its own answers using validation and iterative retrieval.
+
+---
+
+## ⚙️ Current Progress
+
+### ✅ Completed
+- Project structure setup
+- GitHub repository initialized
+
+### 🚧 In Progress
+- RAG pipeline design
+- FAISS integration (planned)
+- LLM integration (planned)
+
+### ⏳ Upcoming
+- Self-correction loop
+- Query refinement module
+- Confidence scoring system
+
+---
+
+## 📌 Tech Stack (Planned)
+- Python
+- FAISS
+- OpenAI API
+- FastAPI (optional)
+
+---
+
+## 🔥 Goal
+Build an AI system that can detect weak answers and improve them automatically using retrieval feedback loops.
